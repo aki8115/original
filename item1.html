@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="utf-8">
+    <title>お弁当キッチン</title>
+    <meta name="description" content="テキストテキストテキストテキストテキストテキストテキストテキスト">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="shortcut icon" href="img/logo.png">
+    <link rel="stylesheet" href="https://unpkg.com/ress/dist/ress.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@400;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <header>
+        <div class="header-container">
+
+            <div class="header-inner">
+
+                <a class="header_logo" href="index.html"><img src="img/logo.png" alt=""></a>
+                <nav>
+                    <ul class="nav-center">
+                        <li><a href="index.html#news">NEWS</a></li>
+                        <li><a href="index.html#menu">MENU</a></li>
+                        <li><a href="index.html#qa">Q&A</a></li>
+                        <li><a href="index.html#reservation">RESERVATION</a></li>
+                        <li><a href="index.html#access">ACCESS</a></li>
+                        <li><a href="mailto:xxxxx@xxx.xxx.com?subject=お問い合わせ">CONTACT</a></li>
+                    </ul>
+                    <ul class="sns">
+
+                        <li class="sns_icon"><a href="https://www.instagram.com/" target="_blank">
+                                <img src="img/instagram-brands-solid-full.svg" alt="instagram"></a>
+                        </li>
+                        <li class="sns_icon"><a href="https://x.com/?lang=ja" target="_blank">
+                                <img src="img/square-x-twitter-brands-solid-full.svg" alt="x"></a>
+                        </li>
+                        <li class="sns_icon"><a href="https://www.facebook.com/" target="_blank">
+                                <img src="img/facebook-brands-solid-full.svg" alt="facebook">
+                            </a></li>
+                    </ul>
+
+
+                </nav>
+            </div>
+
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section id="menu2" class="menu2">
+
+            <div class="menu-detail">
+                <h3 class="section-title">MENU</h3>
+
+                <div class="menu-detail-box s_left">
+
+                    <!-- 画像 -->
+                    <div class="menu-detail-img">
+                        <img src="img/item1.png" alt="ハンバーグ弁当">
+                    </div>
+
+                    <!-- テキスト -->
+                    <div class="menu-detail-text">
+                        <div class="menu-title">
+
+                            <h3 class="menu-name">ハンバーグ弁当</h3>
+                            <p class="menu-price">500円（税込）</p>
+                        </div>
+
+                        <p class="menu-desc">
+                            ふっくらジューシーな手ごねハンバーグを使用した、
+                            お弁当キッチン一番人気のお弁当です。
+                        </p>
+
+                        <ul class="menu-list">
+                            <li>・ハンバーグ</li>
+                            <li>・白ごはん</li>
+                            <li>・副菜2種</li>
+                        </ul>
+
+                        <p class="menu-note">
+                            ※内容は仕入れ状況により変更となる場合があります。<br>
+                            ※アレルギーをお持ちの方は事前にご相談ください。
+                        </p>
+
+                        <!-- <a href="index.html#reservation" class="menu-btn">
+                            ご予約はこちら
+                        </a> -->
+
+                        <div class="frame2">
+
+                            <button class="custom-btn btn">
+                                <a href="#reservation"><span>ご予約はこちらから</span></a>
+                            </button>
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="back-menu">
+                    <a href="index.html#menu">MENU一覧へ戻る</a>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <a class="to-top" href="#"></a>
+        <p>&copy;bento-kitchen</p>
+    </footer>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="js/main.js"></script>
+
+    <!-- <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script> -->
+    <!-- <script src="js/main.js"></script> -->
+    <script>
+        function showConfirmation() {
+            document.getElementById('confirmation').style.display = 'block';
+            return false; // デモ用に送信をブロック
+        }
+    </script>
+    <script>
+        const today = new Date().toISOString().split('T')[0];
+        document.querySelector('input[type="date"]').setAttribute('min', today);
+    </script>
+
+</body>
+
+
+</html>

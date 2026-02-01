@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="utf-8">
+    <title>お弁当キッチン</title>
+    <meta name="description" content="テキストテキストテキストテキストテキストテキストテキストテキスト">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="shortcut icon" href="img/logo.png">
+    <link rel="stylesheet" href="https://unpkg.com/ress/dist/ress.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@400;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <header>
+        <div class="header-container">
+
+            <div class="header-inner">
+
+                <a class="header_logo" href="index.html"><img src="img/logo.png" alt=""></a>
+                <nav>
+                    <ul class="nav-center">
+                        <li><a href="index.html#news">NEWS</a></li>
+                        <li><a href="index.html#menu">MENU</a></li>
+                        <li><a href="index.html#qa">Q&A</a></li>
+                        <li><a href="index.html#reservation">RESERVATION</a></li>
+                        <li><a href="index.html#access">ACCESS</a></li>
+                        <li><a href="mailto:xxxxx@xxx.xxx.com?subject=お問い合わせ">CONTACT</a></li>
+                    </ul>
+                    <ul class="sns">
+
+                        <li class="sns_icon"><a href="https://www.instagram.com/" target="_blank">
+                                <img src="img/instagram-brands-solid-full.svg" alt="instagram"></a>
+                        </li>
+                        <li class="sns_icon"><a href="https://x.com/?lang=ja" target="_blank">
+                                <img src="img/square-x-twitter-brands-solid-full.svg" alt="x"></a>
+                        </li>
+                        <li class="sns_icon"><a href="https://www.facebook.com/" target="_blank">
+                                <img src="img/facebook-brands-solid-full.svg" alt="facebook">
+                            </a></li>
+                    </ul>
+
+
+                </nav>
+            </div>
+
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </header>
+
+    <main>
+
+        <section id="news2" class="news2">
+            <div class="news-detail">
+                <h3 class="section-title">NEWS</h3>
+
+                <div class="news-detail-box s_left">
+                    <p class="news-date">2024.10.15</p>
+                    <p class="news-category">【イベント開催のお知らせ】</p>
+
+                    <h3 class="news-title">
+                        週末限定イベントを開催します
+                    </h3>
+
+                    <div class="news-content">
+                        <p>
+                            いつも「お弁当キッチン」をご利用いただきありがとうございます。
+                        </p>
+
+                        <p>
+                            今週末、○○公園にて期間限定イベントを開催いたします。
+                            人気のハンバーグ弁当をはじめ、数量限定メニューもご用意しております。
+                        </p>
+
+                        <p>
+                            ■ 開催日：10月19日（土）・20日（日）<br>
+                            ■ 時間：11:00〜19:00<br>
+                            ■ 場所：○○公園入口付近
+                        </p>
+
+                        <p>
+                            皆さまのご来店を心よりお待ちしております。
+                        </p>
+                    </div>
+
+                </div>
+
+                <div class="back-news">
+                    <a href="index.html#news">NEWS一覧へ戻る</a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <a class="to-top" href="#"></a>
+        <p>&copy;bento-kitchen</p>
+    </footer>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="js/main.js"></script>
+
+    <!-- <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script> -->
+    <!-- <script src="js/main.js"></script> -->
+    <script>
+        function showConfirmation() {
+            document.getElementById('confirmation').style.display = 'block';
+            return false; // デモ用に送信をブロック
+        }
+    </script>
+    <script>
+        const today = new Date().toISOString().split('T')[0];
+        document.querySelector('input[type="date"]').setAttribute('min', today);
+    </script>
+
+</body>
+
+
+</html>
